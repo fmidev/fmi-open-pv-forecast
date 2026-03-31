@@ -1,6 +1,14 @@
+# DEPRECATED
+This repository is no longer maintained. A more current version of the PV model is available at:
+https://github.com/fmidev/fmi-open-pv-forecast-packaged
+
+The new repository contains a packaged version of the FMI PV model. This packaged version can be integrated into python projects with just a few lines of code. Model also has a few small tweaks built into it.
+
+This repository will be left here just in case someone finds the documentation or the non-packaged version of the model useful.
+
 
 # FMI Open PV Forecast
-**Last update 2024-11-28**
+**Last update 2026-3-11**
 
 ## Description
 Python code for predicting the output from a solar PV installation at given coordinates and panel installation angles. 
